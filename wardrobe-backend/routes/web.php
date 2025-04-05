@@ -5,7 +5,7 @@ use Inertia\Inertia;
 use Laravel\Sanctum\Http\Controllers\CsrfCookieController;
 
 Route::get('/', function () {
-    return Inertia::render('Welcome');
+    return redirect()->route('dashboard');
 })->name('home');
 
 Route::get('dashboard', function () {

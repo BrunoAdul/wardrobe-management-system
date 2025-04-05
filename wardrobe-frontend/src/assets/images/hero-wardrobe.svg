@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="600" height="400" viewBox="0 0 600 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="600" height="400" rx="20" fill="#F0F9FF" />
+  
+  <!-- Wardrobe Cabinet -->
+  <rect x="150" y="50" width="300" height="300" rx="10" fill="#FFFFFF" stroke="#0EA5E9" stroke-width="4" />
+  
+  <!-- Wardrobe Doors -->
+  <rect x="150" y="50" width="150" height="300" rx="5" fill="#FFFFFF" stroke="#0EA5E9" stroke-width="2" />
+  <rect x="300" y="50" width="150" height="300" rx="5" fill="#FFFFFF" stroke="#0EA5E9" stroke-width="2" />
+  
+  <!-- Door Handles -->
+  <circle cx="290" cy="200" r="8" fill="#0EA5E9" />
+  <circle cx="310" cy="200" r="8" fill="#0EA5E9" />
+  
+  <!-- Clothing Items (Stylized) -->
+  <rect x="170" y="80" width="110" height="10" rx="5" fill="#8B5CF6" />
+  <rect x="170" y="100" width="110" height="10" rx="5" fill="#EC4899" />
+  <rect x="170" y="120" width="110" height="10" rx="5" fill="#10B981" />
+  <rect x="170" y="140" width="110" height="10" rx="5" fill="#F59E0B" />
+  <rect x="170" y="160" width="110" height="10" rx="5" fill="#EF4444" />
+  
+  <rect x="320" y="80" width="110" height="10" rx="5" fill="#3B82F6" />
+  <rect x="320" y="100" width="110" height="10" rx="5" fill="#8B5CF6" />
+  <rect x="320" y="120" width="110" height="10" rx="5" fill="#EC4899" />
+  <rect x="320" y="140" width="110" height="10" rx="5" fill="#10B981" />
+  <rect x="320" y="160" width="110" height="10" rx="5" fill="#F59E0B" />
+  
+  <!-- Hangers -->
+  <path d="M180 80L200 60L220 80" stroke="#64748B" stroke-width="2" />
+  <path d="M230 80L250 60L270 80" stroke="#64748B" stroke-width="2" />
+  <path d="M330 80L350 60L370 80" stroke="#64748B" stroke-width="2" />
+  <path d="M380 80L400 60L420 80" stroke="#64748B" stroke-width="2" />
+  
+  <!-- Drawer Section -->
+  <rect x="170" y="220" width="260" height="110" rx="5" fill="#F1F5F9" stroke="#0EA5E9" stroke-width="2" />
+  <rect x="190" y="240" width="220" height="20" rx="5" fill="#FFFFFF" stroke="#0EA5E9" stroke-width="1" />
+  <rect x="190" y="270" width="220" height="20" rx="5" fill="#FFFFFF" stroke="#0EA5E9" stroke-width="1" />
+  <rect x="190" y="300" width="220" height="20" rx="5" fill="#FFFFFF" stroke="#0EA5E9" stroke-width="1" />
+  
+  <!-- Drawer Handles -->
+  <rect x="290" y="245" width="20" height="10" rx="5" fill="#0EA5E9" />
+  <rect x="290" y="275" width="20" height="10" rx="5" fill="#0EA5E9" />
+  <rect x="290" y="305" width="20" height="10" rx="5" fill="#0EA5E9" />
+</svg>
